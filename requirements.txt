@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+pandas
+ucimlrepo
+joblib
+pytest
